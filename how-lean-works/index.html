@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How a computer checked it: sources · some math.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css"></head><body><main>
+<a class="home" href="../">some math. · all videos</a>
+<h1>You've heard the Riemann hypothesis may be proved. Here's how a computer checked it.</h1>
+<a class="watch" href="https://youtu.be/dm8k6NTKt7E">Watch the video →</a>
+
+<h2>Sources</h2>
+<ol>
+<li><a class="what" href="https://alpo.ge/remark.pdf">The note announcing the proof, and its 250,000-page estimate</a><span class="cite">L. Alpöge, 20 Nov 2026</span></li>
+<li><a class="what" href="https://math.mit.edu/~drew/grh/">The first evening's three yeses, the 60 GB export, and where the checks stand</a><span class="cite">A. Sutherland, MIT · verification results</span></li>
+<li><a class="what" href="https://lean-lang.org/doc/reference/latest/ValidatingProofs/">Independent checkers, the comparator, and the three standard axioms</a><span class="cite">Lean Language Reference · Validating a Lean Proof</span></li>
+<li><a class="what" href="https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/">A proof is an object whose shape is the statement</a><span class="cite">J. Avigad, L. de Moura, S. Kong, S. Ullrich, Theorem Proving in Lean 4</span></li>
+<li><a class="what" href="https://arxiv.org/abs/2403.14064">Lean's kernel is a type checker, the same kind of check a compiler does</a><span class="cite">M. Carneiro, Lean4Lean, arXiv, 2024</span></li>
+<li><a class="what" href="https://ammkrn.github.io/type_checking_in_lean4/whats_a_kernel.html">The kernel is small enough for others to rebuild</a><span class="cite">C. Bailey, Type Checking in Lean 4</span></li>
+<li><a class="what" href="https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/LSeries/RiemannZeta.html">Mathlib's statement of the hypothesis, and its million-dollar note</a><span class="cite">Mathlib documentation · RiemannHypothesis</span></li>
+<li><a class="what" href="https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Parity.html">Odd plus odd is even, as Mathlib states it</a><span class="cite">Mathlib documentation · Odd.add_odd</span></li>
+<li><a class="what" href="https://mathlib.org/mathlib_stats.html">Around three hundred thousand theorems in Mathlib</a><span class="cite">Mathlib statistics</span></li>
+<li><a class="what" href="https://lean-lang.org/">What Lean is</a><span class="cite">The Lean website</span></li>
+<li><a class="what" href="https://leodemoura.github.io/blog/2026-8-1-postmortem-for-kernel-soundness-bug-14576/">The 2026 kernel bug: a false "disproof" of Collatz, fixed within an hour</a><span class="cite">L. de Moura, postmortem, 1 Aug 2026</span></li>
+<li><a class="what" href="https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/">The checks a Lean proof needs</a><span class="cite">K. Buzzard, Xena blog, 12 Nov 2026</span></li>
+<li><a class="what" href="https://www.quantamagazine.org/updates/transformation/">Maksym Radziwiłł's question: why is it true?</a><span class="cite">K. Kakaes, Quanta Magazine live updates, 20 Nov 2026</span></li>
+<li><a class="what" href="https://github.com/leanprover/con-leche">con-leche, a checker proved consistent in Lean</a><span class="cite">leanprover/con-leche on GitHub · Rust port: con-ron</span></li>
+<li><a class="what" href="https://github.com/ammkrn/nanoda_lib">nanoda, an independent checker written in Rust</a><span class="cite">C. Bailey, on GitHub</span></li>
+<li><a class="what" href="https://github.com/digama0/lean4lean">lean4lean, Lean's kernel written in Lean</a><span class="cite">M. Carneiro, on GitHub</span></li>
+<li><a class="what" href="https://github.com/leanprover-community/mathlib4">Every Lean line on screen compiles with Lean 4 and Mathlib</a><span class="cite">Mathlib, on GitHub</span></li>
+</ol>
+
+<h2>Further reading</h2>
+<ol>
+<li><a class="what" href="https://adam.math.hhu.de/#/g/leanprover-community/nng4">Learn Lean in your browser</a><span class="cite">The Natural Number Game</span></li>
+<li><a class="what" href="https://leanprover-community.github.io/mathematics_in_lean/">Mathematics in Lean</a><span class="cite">A free book from the Lean community</span></li>
+<li><a class="what" href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/">The Lean community's statement on the Riemann proof</a><span class="cite">Lean and Mathlib communities, 21 Nov 2026</span></li>
+</ol>
+
+<h2>Corrections</h2>
+<p class="correction">8:11 · We said odd plus odd is even "for any two numbers". We meant any two odd numbers.</p>
+<p class="correction">16:52 · We said "some mathematicians have said" this proof doesn't answer why it's true. That was one mathematician, Maksym Radziwiłł, as the credit on screen shows.</p>
+<p class="correction"><span class="note">17:00 · Update: we said Lean's own kernel was still re-checking the proof. Every check has since finished, all passing (the last on 25 Nov). A much shorter Lean proof was also published on 25 Nov, so "seventeen million lines" describes the original release. <a href="https://math.mit.edu/~drew/shortgrh/">See the checks of the shorter proof.</a></span></p>
+
+<footer>Spotted a mistake? Leave a comment under the video and we'll fix it here.</footer>
+</main></body></html>

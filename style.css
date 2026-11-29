@@ -1,0 +1,19 @@
+:root{--ink:#101A2C;--cream:#E9E2D0;--gold:#E8B85C;--dim:#9aa0ab;--line:#24304a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--cream);font:19px/1.6 "EB Garamond",Georgia,serif}
+main{max-width:680px;margin:0 auto;padding:48px 20px 80px}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline}
+.home{font-size:15px;letter-spacing:.04em;color:var(--dim)}
+h1{font-weight:500;font-size:34px;line-height:1.2;margin:18px 0 6px}
+.watch{font-size:17px}
+h2{font-weight:500;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:44px 0 10px;border-bottom:1px solid var(--line);padding-bottom:8px}
+ol{padding-left:0;list-style:none;margin:0}
+li{padding:12px 0;border-bottom:1px solid var(--line)}
+li:last-child{border-bottom:0}
+.what{display:block}
+.cite{display:block;font-size:15px;color:var(--dim)}
+.note{font-size:16px;color:var(--dim)}
+.correction{border-left:2px solid var(--gold);padding:4px 0 4px 16px}
+footer{margin-top:56px;font-size:14px;color:var(--dim)}
+@media(max-width:480px){body{font-size:18px}h1{font-size:28px}main{padding-top:32px}}
