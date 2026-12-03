@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Did AI just break encryption?: sources · some math.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css"></head><body><main>
+<a class="home" href="../">some math. · all videos</a>
+<h1>Did AI just break encryption? What it would actually take</h1>
+<a class="watch" href="https://youtu.be/9EnEJ8cyk3o">Watch the video →</a>
+
+<h2>Sources</h2>
+<p>The news in the video is as of early December 2026, when it was recorded.</p>
+<ol>
+<li><a class="what" href="https://scottaaronson.blog/?p=10362">The comment passing on a rumour of "Factoring in P", later struck through: "a rumor is a rumor is a rumor"</a><span class="cite">S. Aaronson, Shtetl-Optimized, 24 Nov 2026</span></li>
+<li><a class="what" href="https://scottaaronson.blog/?p=10387">A coming theoretical result that "will not lead to imminent danger" for systems in use</a><span class="cite">S. Aaronson, "Every call", Shtetl-Optimized, 27 Nov 2026</span></li>
+<li><a class="what" href="https://github.com/anthropics/formal-math/tree/main/lattices">The four lattice papers and their Lean formalisation; not practical for the parameter sets of ML-KEM and ML-DSA</a><span class="cite">Anthropic, formal-math / lattices, 30 Nov 2026</span></li>
+<li><a class="what" href="https://cirg.org/statements/1/">Outside cryptographers: far short of compromising the current NIST standards</a><span class="cite">Cryptography Incident Review Group, initial assessment, 30 Nov 2026</span></li>
+<li><a class="what" href="https://cirg.org/">Who the Cryptography Incident Review Group are</a><span class="cite">CIRG</span></li>
+<li><a class="what" href="https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research">"Our advice to organisations remains unchanged."</a><span class="cite">UK National Cyber Security Centre, 1 Dec 2026</span></li>
+<li><a class="what" href="https://scottaaronson.blog/?p=10405">He knew the lattice rumour was real; on factoring, "no specific information", only rumours</a><span class="cite">S. Aaronson, "Now It Can Be Told", Shtetl-Optimized, 30 Nov 2026 (and comment 64)</span></li>
+<li><a class="what" href="https://github.com/google-research/google-research/tree/master/cogentic_research_papers">The earlier factoring paper: a proved bound, slower in practice than the method already in use</a><span class="cite">Google Research, cogentic_research_papers, 25 Nov 2026</span></li>
+<li><a class="what" href="https://scottaaronson.blog/?p=10379">"Nothing of practical relevance for cryptography"</a><span class="cite">S. Aaronson, Shtetl-Optimized, 25 Nov 2026</span></li>
+<li><a class="what" href="https://www.nature.com/articles/d41586-026-03875-6">The rumours "could not be confirmed"</a><span class="cite">Nature news, 26 Nov 2026</span></li>
+<li><a class="what" href="https://en.wikipedia.org/wiki/RSA_numbers">Factoring records: RSA-250 (2020), RSA-260 (3 Sep 2026) and RSA-270 (12 Nov 2026); RSA-2048 has 617 digits and is unfactored</a><span class="cite">"RSA numbers", Wikipedia</span></li>
+<li><a class="what" href="https://cognition.com/blog/factoring-rsa-260">RSA-260: the usual method on graphics chips, AI-written code, "essentially no algorithmic advancements"; RSA-2048 not meaningfully affected</a><span class="cite">E. Lu, Cognition, 9 Sep 2026</span></li>
+<li><a class="what" href="https://saweis.net/posts/rsa-896.html">RSA-896, and why it doesn't affect RSA-2048 keys</a><span class="cite">S. A. Weis, 19 Sep 2026</span></li>
+<li><a class="what" href="https://en.wikipedia.org/wiki/Discrete_logarithm_records">Records for the clock problem (the discrete logarithm)</a><span class="cite">"Discrete logarithm records", Wikipedia</span></li>
+<li><a class="what" href="https://doi.org/10.1109/TIT.1976.1055638">Sharing a secret while everyone listens</a><span class="cite">W. Diffie and M. Hellman, "New directions in cryptography", IEEE Trans. Information Theory 22(6), 1976</span></li>
+<li><a class="what" href="https://doi.org/10.1145/359340.359342">RSA</a><span class="cite">R. Rivest, A. Shamir and L. Adleman, Communications of the ACM 21(2), 1978</span></li>
+<li><a class="what" href="https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange">The key exchange, and the paint-mixing picture</a><span class="cite">"Diffie–Hellman key exchange", Wikipedia</span></li>
+<li><a class="what" href="https://www.rfc-editor.org/rfc/rfc8446">What the padlock does: a fresh exchange per connection, and the site signs it</a><span class="cite">RFC 8446, TLS 1.3, 2018</span></li>
+<li><a class="what" href="https://www.rfc-editor.org/rfc/rfc9325">The older way that sent the secret itself (why some old recordings would open)</a><span class="cite">RFC 9325, §7.3, 2022</span></li>
+<li><a class="what" href="https://safecurves.cr.yp.to/rho.html">The best known attack on the curve used today is the generic one</a><span class="cite">D. J. Bernstein and T. Lange, SafeCurves</span></li>
+<li><a class="what" href="https://rjlipton.com/2013/05/06/a-most-perplexing-mystery/">No known way to turn one street into the other</a><span class="cite">R. Lipton, "A Most Perplexing Mystery", 2013</span></li>
+<li><a class="what" href="https://eprint.iacr.org/2020/697">The clock problem is "not much harder" than factoring a number of the same size</a><span class="cite">F. Boudot, P. Gaudry, A. Guillevic, N. Heninger, E. Thomé and P. Zimmermann, 2020</span></li>
+<li><a class="what" href="https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/">Browsers that add ML-KEM to the exchange by default</a><span class="cite">Cloudflare docs, "PQC support"</span></li>
+<li><a class="what" href="https://support.apple.com/en-us/122756">iOS and macOS 26 offer the same hybrid exchange</a><span class="cite">Apple Support</span></li>
+<li><a class="what" href="https://scotthelme.co.uk/top-1-million-analysis-june-2026-the-state-of-crypto/">About half of sites sign with RSA keys (306,042 RSA against 340,498 elliptic-curve)</a><span class="cite">S. Helme, Top 1 Million analysis, June 2026</span></li>
+<li><a class="what" href="https://arxiv.org/abs/quant-ph/9508027">Shor's algorithm (announced 1994)</a><span class="cite">P. Shor, SIAM J. Computing 26(5), 1997 · <a href="https://doi.org/10.1137/S0097539795293172">journal version</a></span></li>
+<li><a class="what" href="https://arxiv.org/abs/2505.15917">How big a quantum computer RSA-2048 would need</a><span class="cite">C. Gidney, 2025</span></li>
+<li><a class="what" href="https://www.pma.caltech.edu/news/caltech-team-sets-record-with-6100-qubit-array">Today's machines: thousands of noisy qubits</a><span class="cite">Caltech news</span></li>
+<li><a class="what" href="https://csrc.nist.gov/pubs/ir/8547/final">The dates for the old locks: deprecated after 2030, disallowed after 2035</a><span class="cite">NIST IR 8547, Transition to Post-Quantum Cryptography Standards, Oct 2026 · <a href="https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf">PDF</a></span></li>
+<li><a class="what" href="https://en.wikipedia.org/wiki/Shor%27s_algorithm">The largest number split with Shor's algorithm is 21 (2012), using the answer to simplify the run</a><span class="cite">"Shor's algorithm", Wikipedia</span></li>
+<li><a class="what" href="https://csrc.nist.gov/pubs/fips/203/final">ML-KEM, the lattice lock</a><span class="cite">NIST FIPS 203, Aug 2024</span></li>
+<li><a class="what" href="https://letsencrypt.org/2026/06/03/pq-certs">Post-quantum certificates aren't on the public web yet</a><span class="cite">Let's Encrypt, 3 Jun 2026</span></li>
+<li><a class="what" href="https://www.claymath.org/millennium/p-vs-np/">P vs NP: nobody has proved a one-way street exists</a><span class="cite">Clay Mathematics Institute</span></li>
+<li><a class="what" href="https://en.wikipedia.org/wiki/P_versus_NP_problem">Why a proved one-way street would settle P vs NP</a><span class="cite">"P versus NP problem", Wikipedia</span></li>
+</ol>
+
+<h2>Further reading</h2>
+<ol>
+<li><a class="what" href="https://scottaaronson.blog/?p=10405">The clearest expert account of the lattice result, and of what is and isn't known</a><span class="cite">S. Aaronson, "Now It Can Be Told"</span></li>
+<li><a class="what" href="https://cirg.org/statements/1/">What the lattice papers do and don't break</a><span class="cite">CIRG, initial assessment</span></li>
+<li><a class="what" href="https://cognition.com/blog/factoring-rsa-260">How a factoring record is actually set</a><span class="cite">E. Lu, "Factoring RSA-260"</span></li>
+<li><a class="what" href="https://doi.org/10.1109/TIT.1976.1055638">The paper that started public-key cryptography</a><span class="cite">W. Diffie and M. Hellman, 1976</span></li>
+</ol>
+
+<h2>Corrections</h2>
+<p class="correction">2:17 · We said the record fell twice in September. RSA-260 was split on 3 September 2026 and RSA-270 on 12 November 2026.</p>
+
+<h2>Music</h2>
+<ol>
+<li><a class="what" href="https://freemusicarchive.org/music/lee-rosevere">"Thoughtful"</a><span class="cite">Lee Rosevere, CC BY 4.0</span></li>
+</ol>
+
+<footer>Spotted a mistake? Leave a comment under the video and we'll fix it here.</footer>
+</main></body></html>
